@@ -1,0 +1,20 @@
+venv/
+.env
+
+# macOS junk
+.DS_Store
+
+# Python venv
+venv/
+
+# Whisper temp audio files
+whisper-subtitles/*.mp3
+whisper-subtitles/*.m4a
+whisper-subtitles/*.wav
+whisper-subtitles/temp_audio_input*
+
+hello.py
+step1_basics.py
+step2_functions.py
+step3_fake_recommender.py
+test_setup.py
