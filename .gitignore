@@ -18,3 +18,10 @@ step1_basics.py
 step2_functions.py
 step3_fake_recommender.py
 test_setup.py
+
+# Debug / temp files
+debug_*.py
+*.srt
+*.m4a
+temp_audio_input*
+
