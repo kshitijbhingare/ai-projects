@@ -84,7 +84,6 @@ I’m actively expanding this repo with:
 - More AI tools (RAG, TTS/dubbing, churn + LTV models).
 - Deeper case-study style documentation and product write-ups.
 
-If you’d like to discuss these projects or roles in AI Product / Applied AI:
-
+If you’d like to discuss these projects or roles in AI Product / Applied AI, feel free to reach out using the details below:
 - Email: *kshitijbhingare@gmail.com*
 - LinkedIn: *https://www.linkedin.com/in/kshitijbhingare/*
